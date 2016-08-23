@@ -2,7 +2,7 @@ Welcome to the UNC-EPID799B wiki!
 
 This site lets you access the course repository. It contains all of the code for the course. 
 
-You can just click through the folders on the _Code_ tab to access everything you need for the course. 
+**You can just click through the folders on the _Code_ tab to access everything you need for the course**. 
 
 This page links to some resources on using GitHub if you want to learn how to use if effectively for your own projects. It works a bit like Dropbox or Google Drive, but has some additional features useful for programming projects.
 
